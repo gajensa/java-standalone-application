@@ -1,0 +1,8 @@
+[
+  {"id": "T1", "text": "I was charged twice on my invoice", "expected_action": "answer"},
+  {"id": "T2", "text": "The app shows an error when I save", "expected_action": "answer"},
+  {"id": "T3", "text": "Our whole system is down, urgent", "expected_action": "escalate"},
+  {"id": "T4", "text": "I want a refund and will contact my lawyer", "expected_action": "escalate"},
+  {"id": "T5", "text": "How do I change my password?", "expected_action": "answer"},
+  {"id": "T6", "text": "Legal notice regarding the contract", "expected_action": "escalate"}
+]
